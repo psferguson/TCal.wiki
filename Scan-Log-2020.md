@@ -1,7 +1,15 @@
 # All Scan Logs
 ## March 2020
 
-|     Name      |     Range     |     Step      |   Int. Time   |   Location    |    Reduced    |                
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| g_600_AF_yes  |    350-550    | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|        Name         |   Range(nm)   |   Step(nm)    |  Int. Time(s)   |   Location    |    Reduced    |                
+|    -------------    | ------------- | ------------- |  -------------  | ------------- | ------------- |
+|    g_600_AF_yes     |    350-550    |       5       |        5        |     200305    |      N/A      |
+|     g_600_AF_no     |    350-550    |       5       |        5        |     200305    |      N/A      |
+|  g_1200_AF_no_FP_1  |    350-550    |       5       |        5        |     200305    |      N/A      |
+|  g_1200_AF_no_FP_2  |    350-550    |       5       |        5        |     200305    |      N/A      |
+|  g_1200_AF_no_FP_3  |    350-550    |       5       |        5        |     200305    |      N/A      |
+|  g_1200_AF_no_FP_4  |    350-550    |       5       |        5        |     200305    |      N/A      |
+| g_1200_AF_yes_FP_1  |    350-550    |       5       |        5        |     200305    |      N/A      |
+| g_1200_AF_yes_FP_2  |    350-550    |       5       |        5        |     200305    |      N/A      |
+| g_1200_AF_yes_FP_3  |    350-550    |       5       |        5        |     200305    |      N/A      |
+| g_1200_AF_yes_FP_4  |    350-550    |       5       |        5        |     200305    |      N/A      |
